@@ -1,0 +1,6 @@
+# Dependencias (instaladas automaticamente por instalar.bat / instalar.sh)
+psutil>=5.9        # informacoes do sistema, discos e processos (RF3, RF11)
+pynput>=1.7.6      # injecao de mouse/teclado pela API do SO: SendInput (Windows) / XTest (Linux) (RF6-RF8)
+mss>=9.0           # captura de tela: GDI BitBlt (Windows) / XGetImage (Linux) (RF9-RF10)
+Pillow>=10.0       # compressao JPEG/PNG e exibicao das imagens no controlador
+cryptography>=41   # geracao do certificado TLS autoassinado do agente

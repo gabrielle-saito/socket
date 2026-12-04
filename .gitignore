@@ -1,0 +1,11 @@
+# Ambiente virtual e caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Gerados em tempo de execução (cada máquina tem os seus)
+logs/
+certificados/
+config_controlador.json
+*.parcial

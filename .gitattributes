@@ -1,0 +1,5 @@
+# Scripts do Windows precisam de CRLF; scripts do Linux precisam de LF.
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.md  text eol=lf
