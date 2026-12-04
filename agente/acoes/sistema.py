@@ -32,7 +32,8 @@ def _iso_local(ts: float) -> str:
 def _monitores() -> List[Dict[str, int]]:
     try:
         import mss
-        with mss.mss() as sct:
+        from .tela import abrir_captura
+        with abrir_captura(mss) as sct:
             return [{"indice": i, "left": m["left"], "top": m["top"],
                      "largura": m["width"], "altura": m["height"]}
                     for i, m in enumerate(sct.monitors) if i > 0]

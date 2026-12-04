@@ -31,6 +31,11 @@ def _importar():
         raise ErroAcao("TELA_INDISPONIVEL", f"captura de tela indisponível: {exc}") from None
 
 
+def abrir_captura(mss):
+    """Abre o capturador de tela: mss 10+ usa mss.MSS; versões anteriores, mss.mss."""
+    return (getattr(mss, "MSS", None) or mss.mss)()
+
+
 def _escolher_monitor(sct, indice: int):
     monitores = sct.monitors  # [0] = todos os monitores juntos; [1..n] = cada monitor
     if not 0 <= indice < len(monitores):
@@ -73,7 +78,7 @@ def capturar_tela(req) -> Dict[str, Any]:
     qualidade = arg_int(req.args, "qualidade", 70, minimo=10, maximo=95, ajustar=True)
     escala = arg_float(req.args, "escala", 1.0, minimo=0.1, maximo=1.0)
     indice = arg_int(req.args, "monitor", 1, minimo=0, maximo=32, ajustar=True)
-    with mss.mss() as sct:
+    with abrir_captura(mss) as sct:
         _, info_monitor, monitor = _escolher_monitor(sct, indice)
         img = _capturar(sct, Image, monitor)
         n_monitores = len(sct.monitors) - 1
@@ -106,7 +111,7 @@ class TransmissorTela(threading.Thread):
         intervalo = 1.0 / self.fps
         try:
             mss, Image, ImageChops = _importar()
-            with mss.mss() as sct:
+            with abrir_captura(mss) as sct:
                 _, info_monitor, monitor = _escolher_monitor(sct, self.monitor)
                 anterior = None
                 ultimo_completo = 0.0

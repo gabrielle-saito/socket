@@ -348,7 +348,8 @@ class TestTela(unittest.TestCase):
     def setUpClass(cls):
         try:
             import mss
-            with mss.mss() as sct:
+            from agente.acoes.tela import abrir_captura
+            with abrir_captura(mss) as sct:
                 sct.grab(sct.monitors[1] if len(sct.monitors) > 1 else sct.monitors[0])
         except Exception as exc:
             raise unittest.SkipTest(f"sem tela disponível: {exc}")
