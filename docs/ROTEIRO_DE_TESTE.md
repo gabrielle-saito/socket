@@ -1,4 +1,4 @@
-# Roteiro de Teste e Demonstração (até 5 minutos)
+# Roteiro de Teste e Demonstração
 
 **Máquinas:**
 
@@ -8,7 +8,7 @@
 As duas máquinas pertencem ao grupo e ficam na mesma rede. Se a rede do laboratório isolar os aparelhos,
 use o hotspot de um celular do grupo.
 
-## Preparação (antes da apresentação — não conta no tempo)
+## Preparação
 
 | # | Onde | Ação | Esperado |
 |---|---|---|---|
@@ -42,7 +42,7 @@ use o hotspot de um celular do grupo.
 | 4:35 | 19 | A | Abrir `logs/agente_AAAA-MM-DD.log` | Conexões, falha de senha, consentimento e **cada comando** com data, hora e origem | Log | ☐ |
 | 4:50 | 20 | — | Encerramento: resumir que não há persistência, ocultação ou propagação ("apagar a pasta desinstala") | — | Seção 3 | ☐ |
 
-## Testes de robustez (fazer no ensaio; mostrar se sobrar tempo)
+## Testes de robustez 
 
 | # | Ação | Resultado esperado | OK |
 |---|---|---|---|
