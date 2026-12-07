@@ -53,9 +53,3 @@ use o hotspot de um celular do grupo.
 | R5 | Terminal: `ping -t 127.0.0.1` (Linux: `ping 127.0.0.1`) com timeout 3 s | "TEMPO ESGOTADO — o processo e seus filhos foram encerrados" | ☐ |
 | R6 | Minimizar a janela do agente durante a sessão | Ela volta sozinha (o aviso não pode sumir) | ☐ |
 | R7 | Agente com `--sem-tls` + Wireshark (filtro `tcp.port==5000`) | Comandos legíveis em JSON. Com TLS, só aparece *Application Data* cifrado | ☐ |
-
-## Registro do ensaio
-
-| Data | Máquina A (SO / IP) | Máquina C (SO / IP) | Rede | Observações |
-|---|---|---|---|---|
-| | | | | |
