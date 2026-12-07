@@ -1,9 +1,8 @@
 # Relatório Técnico — Ferramenta de Administração Remota via Sockets
 
 **Disciplina:** Sistemas Operacionais — Trabalho Final
-**Integrantes:** _[nome 1]_ · _[nome 2]_ · _[nome 3]_
-**Data:** _[dd/mm/aaaa]_
-**Repositório:** _[link do Git]_
+**Integrantes:** _GABRIELLE MIYUKI SAITO_ · _MANUELLY MAY BRITES_ · _STEFANI PERIN WILSEM_
+**Data:** _06/12/2026_
 
 ---
 
